@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programmes — Elite Gym Abidjan</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .level-badge {
+      font-size: 0.68rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-family: var(--font-title);
+    }
+
+    .level-debutant {
+      background: rgba(40, 200, 100, 0.15);
+      color: #3ecf7a;
+      border: 1px solid rgba(40, 200, 100, 0.3);
+    }
+
+    .level-inter {
+      background: rgba(201, 168, 76, 0.15);
+      color: var(--gold);
+      border: 1px solid rgba(201, 168, 76, 0.3);
+    }
+
+    .level-avance {
+      background: rgba(220, 60, 60, 0.15);
+      color: #e05c5c;
+      border: 1px solid rgba(220, 60, 60, 0.3);
+    }
+
+    .prog-detail-card {
+      background: var(--dark2);
+      border: 1px solid rgba(201, 168, 76, 0.1);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: var(--transition);
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .prog-detail-card:hover {
+      border-color: rgba(201, 168, 76, 0.45);
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-gold);
+    }
+
+    .prog-detail-card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .prog-detail-body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    /* Aligne le titre h3 à la même hauteur sur toutes les cartes */
+    .prog-detail-body h3 {
+      min-height: 3rem;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    /* Aligne la description p à la même hauteur sur toutes les cartes */
+    .prog-detail-body > p {
+      min-height: 4.5rem;
+    }
+
+    .prog-benefits {
+      list-style: none;
+      margin-top: 1rem;
+    }
+
+    .prog-benefits li {
+      font-size: 0.85rem;
+      color: var(--gray-light);
+      padding: 0.3rem 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .prog-benefits li i {
+      color: var(--gold);
+      font-size: 0.75rem;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+      <a class="navbar-brand text-white" href="index.html">ELITE<span>GYM</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="programs.html">Programmes</a></li>
+          <li class="nav-item"><a class="nav-link" href="pricing.html">Tarifs</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3"><a class="btn btn-gold" href="contact.html#essai">Essai Gratuit</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+
+  <section>
+    <div class="container">
+      <div class="text-center mb-5">
+        <span class="section-tag">Choisissez votre discipline</span>
+        <h2 class="section-title">Des Programmes <span style="color:var(--gold)">Pour Tous</span></h2>
+        <div class="gold-line"></div>
+        <p style="max-width:580px;margin:0 auto;color:var(--gray)">Que vous soyez débutant, intermédiaire ou athlète
+          avancé, nous avons le programme adapté à vos objectifs.</p>
+      </div>
+      <div class="row g-4">
+
+        <!-- Musculation -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=80" alt="Musculation" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-inter">Intermédiaire</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">3–5 séances/sem</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">Musculation</h3>
+              <p style="font-size:0.88rem">Développez votre masse musculaire avec nos équipements professionnels et nos
+                coachs spécialisés en hypertrophie et en force.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Prise de masse musculaire</li>
+                <li><i class="bi bi-check-circle-fill"></i>Renforcement musculaire global</li>
+                <li><i class="bi bi-check-circle-fill"></i>Programme de force progressive</li>
+                <li><i class="bi bi-check-circle-fill"></i>Suivi des performances</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cardio -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=600&q=80" alt="Cardio" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-debutant">Débutant</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">2–4 séances/sem</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">Cardio Training</h3>
+              <p style="font-size:0.88rem">Tapis de course, vélos, elliptiques et rameurs. Un espace cardio complet pour
+                améliorer votre endurance et brûler les graisses.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Amélioration de l'endurance</li>
+                <li><i class="bi bi-check-circle-fill"></i>Perte de poids progressive</li>
+                <li><i class="bi bi-check-circle-fill"></i>Santé cardiovasculaire</li>
+                <li><i class="bi bi-check-circle-fill"></i>Machines modernes guidées</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fitness -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600&q=80" alt="Fitness" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-debutant">Débutant</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">3 séances/sem</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">Fitness & Tonification</h3>
+              <p style="font-size:0.88rem">Des cours collectifs dynamiques pour affiner votre silhouette, tonifier vos
+                muscles et booster votre énergie au quotidien.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Tonification du corps entier</li>
+                <li><i class="bi bi-check-circle-fill"></i>Cours collectifs motivants</li>
+                <li><i class="bi bi-check-circle-fill"></i>Idéal pour les femmes</li>
+                <li><i class="bi bi-check-circle-fill"></i>Ambiance de groupe</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coaching -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Coaching" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-inter">Tous niveaux</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">Sur mesure</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">Coaching Personnel</h3>
+              <p style="font-size:0.88rem">Un coach dédié rien que pour vous. Programme individualisé, suivi
+                hebdomadaire et ajustements constants pour des résultats rapides.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Programme 100% personnalisé</li>
+                <li><i class="bi bi-check-circle-fill"></i>Coach attitré</li>
+                <li><i class="bi bi-check-circle-fill"></i>Plan nutrition inclus</li>
+                <li><i class="bi bi-check-circle-fill"></i>Bilan hebdomadaire</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- HIIT -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?w=600&q=80" alt="HIIT" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-avance">Avancé</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">2–3 séances/sem</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">HIIT / Cross Training</h3>
+              <p style="font-size:0.88rem">Entraînements à haute intensité pour brûler un maximum de calories en peu de
+                temps. Combinez cardio et force explosive.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Brûlage calorique intense</li>
+                <li><i class="bi bi-check-circle-fill"></i>Amélioration explosive</li>
+                <li><i class="bi bi-check-circle-fill"></i>Séances de 45 min</li>
+                <li><i class="bi bi-check-circle-fill"></i>Groupes limités à 12 pers.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Perte de poids -->
+        <div class="col-md-6 col-lg-4">
+          <div class="prog-detail-card">
+            <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=600&q=80" alt="Perte de poids" />
+            <div class="prog-detail-body">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <span class="level-badge level-debutant">Débutant</span>
+                <span style="color:var(--gold);font-size:0.8rem;font-family:var(--font-title)">4 séances/sem</span>
+              </div>
+              <h3 style="color:var(--white);margin:0.75rem 0 0.5rem">Perte de Poids</h3>
+              <p style="font-size:0.88rem">Un programme combiné cardio + musculation + nutrition pour une perte de poids
+                durable et sans frustration.</p>
+              <ul class="prog-benefits">
+                <li><i class="bi bi-check-circle-fill"></i>Déficit calorique contrôlé</li>
+                <li><i class="bi bi-check-circle-fill"></i>Conseils nutrition</li>
+                <li><i class="bi bi-check-circle-fill"></i>Suivi des mensurations</li>
+                <li><i class="bi bi-check-circle-fill"></i>Résultats visibles en 30j</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /row -->
+    </div>
+  </section>
+
+  <!-- CTA + FOOTER programs.html -->
+  <section class="cta-section">
+    <div class="container">
+      <span class="section-tag">Passez à l'action</span>
+      <h2 class="section-title mb-3">Trouvez Votre <span style="color:var(--gold)">Programme Idéal</span></h2>
+      <p style="max-width:480px;margin:0 auto 2rem;color:rgba(255,255,255,0.7)">Nos coachs vous aident à choisir le
+        programme qui vous correspond le mieux lors de votre séance d'essai gratuite.</p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center">
+        <a href="contact.html#essai" class="btn-gold">Réserver un Essai Gratuit</a>
+        <a href="https://wa.me/2250100080867" target="_blank" class="btn-whatsapp"><i class="bi bi-whatsapp"></i>
+          WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-4">
+          <div class="footer-brand">ELITE<span>GYM</span></div>
+          <p class="footer-desc mb-3">La salle de sport premium d'Abidjan. Coachs certifiés, équipements modernes,
+            ambiance motivante.</p>
+          <div class="social-links">
+            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link"><i class="bi bi-tiktok"></i></a>
+            <a href="https://wa.me/2250100080867" class="social-link"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Liens utiles</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="programs.html">Programmes</a></li>
+            <li><a href="pricing.html">Tarifs</a></li>
+            <li><a href="gallery.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <div class="footer-heading">Horaires</div>
+          <ul class="footer-links">
+            <li><a href="#">Lun–Ven : 06h–22h</a></li>
+            <li><a href="#">Samedi : 07h–20h</a></li>
+            <li><a href="#">Dimanche : 08h–14h</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="footer-heading">Contact</div>
+          <div class="footer-contact-item">
+            <i class="bi bi-geo-alt-fill"></i>
+            <span>Cocody, Abidjan, Côte d'Ivoire</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-telephone-fill"></i>
+            <span>+225 01 00 08 08 67</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-envelope-fill"></i>
+            <span>contact@elitegymabidjan.ci</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="bi bi-whatsapp"></i>
+            <span><a href="https://wa.me/2250100080867" style="color:var(--gold)">WhatsApp direct</a></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <a href="https://wa.me/2250100080867" target="_blank" class="wa-float"><i class="bi bi-whatsapp"></i></a>
+  <a href="#" class="back-top" id="backTop"><i class="bi bi-arrow-up"></i></a>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
